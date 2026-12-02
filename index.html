@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Scientific calculator">
+      <div class="display" id="display">
+        <div class="display-top">
+          <span class="mode-tag" id="modeTag">DEG</span>
+          <span class="history" id="history"></span>
+        </div>
+        <div class="expression" id="expression" aria-live="polite">0</div>
+        <div class="preview" id="preview">&nbsp;</div>
+      </div>
+
+      <div class="keys">
+        <!-- control row -->
+        <button class="key util clear" data-action="clear" aria-label="All clear">AC</button>
+        <button class="key util toggle" data-action="second" aria-pressed="false" aria-label="Second functions">2nd</button>
+        <button class="key util mode" data-action="mode" id="modeKey" aria-label="Angle unit">DEG</button>
+        <button class="key sci" data-key="(">(</button>
+        <button class="key sci" data-key=")">)</button>
+
+        <!-- trig + log -->
+        <button class="key sci" data-key="sin(" data-alt-key="sin⁻¹(" data-label="sin" data-alt-label="sin⁻¹">sin</button>
+        <button class="key sci" data-key="cos(" data-alt-key="cos⁻¹(" data-label="cos" data-alt-label="cos⁻¹">cos</button>
+        <button class="key sci" data-key="tan(" data-alt-key="tan⁻¹(" data-label="tan" data-alt-label="tan⁻¹">tan</button>
+        <button class="key sci" data-key="ln(" data-alt-key="e^(" data-label="ln" data-alt-label="eˣ">ln</button>
+        <button class="key sci" data-key="log(" data-alt-key="10^(" data-label="log" data-alt-label="10ˣ">log</button>
+
+        <!-- powers + roots -->
+        <button class="key sci" data-key="√(" data-alt-key="∛(" data-label="√" data-alt-label="∛">√</button>
+        <button class="key sci" data-key="^2" data-alt-key="^3" data-label="x²" data-alt-label="x³">x²</button>
+        <button class="key sci" data-key="^" data-label="xʸ">xʸ</button>
+        <button class="key sci" data-key="inv(" data-label="1/x">1/x</button>
+        <button class="key sci" data-key="!" data-label="n!">n!</button>
+
+        <!-- keypad -->
+        <button class="key num" data-key="7">7</button>
+        <button class="key num" data-key="8">8</button>
+        <button class="key num" data-key="9">9</button>
+        <button class="key op" data-key="÷" aria-label="Divide">÷</button>
+        <button class="key util" data-action="backspace" aria-label="Backspace">⌫</button>
+
+        <button class="key num" data-key="4">4</button>
+        <button class="key num" data-key="5">5</button>
+        <button class="key num" data-key="6">6</button>
+        <button class="key op" data-key="×" aria-label="Multiply">×</button>
+        <button class="key sci" data-key="%" aria-label="Percent">%</button>
+
+        <button class="key num" data-key="1">1</button>
+        <button class="key num" data-key="2">2</button>
+        <button class="key num" data-key="3">3</button>
+        <button class="key op" data-key="−" aria-label="Subtract">−</button>
+        <button class="key sci" data-key="π" data-alt-key="e" data-label="π" data-alt-label="e" aria-label="Pi">π</button>
+
+        <button class="key num" data-key="0">0</button>
+        <button class="key num" data-key=".">.</button>
+        <button class="key util" data-action="sign" aria-label="Toggle sign">±</button>
+        <button class="key op" data-key="+" aria-label="Add">+</button>
+        <button class="key equals" data-action="equals" aria-label="Equals">=</button>
+      </div>
+
+      <p class="hint">2nd gives inverse functions · keyboard supported</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
